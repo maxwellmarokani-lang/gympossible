@@ -1,0 +1,94 @@
+
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>GYMpossible™</title>
+<link rel="stylesheet" href="styles.css">
+<script src="script.js" defer></script>
+</head>
+
+<body>
+
+<header>
+<h1>GYMpossible™</h1>
+<p>Wir formen Körper. Meistens andere als deinen.</p>
+</header>
+
+<nav>
+<a href="#shop">Shop</a>
+<a href="#trainer">Trainer</a>
+<a href="#calendar">Kurse</a>
+<a href="#tracker">Fortschritt</a>
+</nav>
+
+<section id="shop">
+<h2>Merch Shop</h2>
+
+<div class="grid">
+
+<div class="card">
+<h3>GYMpossible Shirt</h3>
+<button onclick="addToCart('Shirt')">In Warenkorb</button>
+</div>
+
+<div class="card">
+<h3>GYMpossible Handtuch</h3>
+<button onclick="addToCart('Handtuch')">In Warenkorb</button>
+</div>
+
+</div>
+
+<h3>🛒 Warenkorb</h3>
+<ul id="cart"></ul>
+<button onclick="checkout()">Checkout</button>
+
+</section>
+
+<section id="trainer">
+<h2>Trainer Team</h2>
+
+<div class="grid">
+
+<div class="card">
+<h3>Kevin – Motivationsspezialist</h3>
+<p>Kann perfekt nicken.</p>
+</div>
+
+<div class="card">
+<h3>Sandra – Core Expertin</h3>
+<p>Weiß auch nicht was Core ist.</p>
+</div>
+
+</div>
+
+</section>
+
+<section id="calendar">
+<h2>Kursplan</h2>
+
+<table>
+<tr><th>Tag</th><th>Kurs</th></tr>
+<tr><td>Montag</td><td>Yoga & Handy Flow</td></tr>
+<tr><td>Mittwoch</td><td>Cardio & Existenzbewältigung</td></tr>
+<tr><td>Freitag</td><td>Selfie Workout</td></tr>
+</table>
+
+</section>
+
+<section id="tracker">
+<h2>Fortschritts Tracker</h2>
+
+<input type="number" id="weight" placeholder="Gewicht eingeben">
+<button onclick="saveProgress()">Speichern</button>
+<p id="progress"></p>
+
+</section>
+
+<footer>
+<p>© 2026 GYMpossible™</p>
+</footer>
+
+</body>
+</html>
